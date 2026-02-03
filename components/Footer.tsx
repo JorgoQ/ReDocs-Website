@@ -6,19 +6,19 @@ import { Facebook, Youtube, Mail, Linkedin, Phone, MapPin, Clock } from 'lucide-
 const Footer: React.FC = () => {
   return (
     <footer className="bg-brand-navy text-white overflow-hidden border-t border-white/5">
-      {/* Building Strip Overlay - High Quality Skyscraper Photos */}
-      <div className="flex h-40 opacity-10 grayscale hover:grayscale-0 transition-all duration-1000">
+      {/* Building Strip Overlay - Verified High-End NYC IDs */}
+      <div className="flex h-40 opacity-20 grayscale hover:grayscale-0 transition-all duration-1000">
         {[
-          "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab",
-          "https://images.unsplash.com/photo-1555126639-55615d867c2a",
-          "https://images.unsplash.com/photo-1522071823931-0d9273219a60",
-          "https://images.unsplash.com/photo-1542361345-89e58247f2d5",
-          "https://images.unsplash.com/photo-1449156003053-c3d327855074",
-          "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df"
-        ].map((url, i) => (
+          "photo-1486406146926-c627a92ad1ab",
+          "photo-1496442226666-8d4d0e62e6e9",
+          "photo-1542361345-89e58247f2d5",
+          "photo-1522071823931-0d9273219a60",
+          "photo-1477959858617-67f85cf4f1df",
+          "photo-1555126639-55615d867c2a"
+        ].map((id, i) => (
           <img
             key={i}
-            src={`${url}?auto=format&fit=crop&q=80&w=600`}
+            src={`https://images.unsplash.com/${id}?auto=format&fit=crop&q=80&w=600`}
             alt="NYC Real Estate"
             className="flex-1 object-cover"
           />

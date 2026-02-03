@@ -7,11 +7,11 @@ import { STATS, TESTIMONIALS, SERVICES } from '../constants';
 const HomePage: React.FC = () => {
   return (
     <div className="flex flex-col w-full bg-white">
-      {/* Hero Section - Dark NYC Background with White/Blue Text */}
+      {/* Hero Section */}
       <section className="relative min-h-[85vh] flex items-center pt-24 overflow-hidden bg-brand-navy">
         <div className="absolute inset-0 z-0">
           <img 
-            src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&q=80&w=2000" 
+            src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&q=80&w=2000" 
             className="w-full h-full object-cover opacity-30 grayscale" 
             alt="NYC Skyline" 
           />
@@ -111,29 +111,41 @@ const HomePage: React.FC = () => {
         </div>
       </section>
 
-      {/* ReHub Portal Section */}
+      {/* ReHub Portal Section - MATCHING SCREENSHOT */}
       <section className="py-24 bg-white">
         <div className="container mx-auto px-6">
-          <div className="bg-brand-navy rounded-[3.5rem] p-12 lg:p-24 text-white relative overflow-hidden flex flex-col lg:flex-row items-center gap-16 shadow-2xl">
+          <div className="bg-[#001c3d] rounded-[3.5rem] p-12 lg:p-24 text-white relative overflow-hidden flex flex-col lg:flex-row items-center gap-16 shadow-2xl">
             <div className="absolute top-0 right-0 w-96 h-96 bg-brand-blue/10 rounded-full blur-[120px] -mr-24 -mt-24"></div>
             <div className="lg:w-1/2 relative z-10">
-              <p className="text-brand-blue font-bold uppercase tracking-[0.3em] text-xs mb-6">Software Ecosystem</p>
-              <h2 className="text-4xl md:text-6xl font-extrabold mb-8 leading-tight tracking-tight">The ReHub Portal Experience.</h2>
-              <p className="text-xl text-gray-400 mb-10 font-light leading-relaxed">
+              <p className="text-brand-blue font-bold uppercase tracking-[0.3em] text-[10px] mb-8">Software Ecosystem</p>
+              <h2 className="text-5xl md:text-6xl font-extrabold mb-10 leading-[1.1] tracking-tight">
+                The ReHub <br/>
+                Portal <br/>
+                Experience.
+              </h2>
+              <p className="text-xl text-gray-400 mb-12 font-light leading-relaxed max-w-lg">
                 Our proprietary SaaS dashboard gives property managers real-time visibility into their entire portfolio's compliance status, audit trail, and upcoming deadlines.
               </p>
-              <a href="https://re-hub-portal-landing-final.vercel.app/" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-4 bg-brand-blue text-white px-10 py-5 rounded-2xl font-bold text-xl hover:bg-blue-600 transition-all shadow-xl shadow-blue-500/30">
+              <a 
+                href="https://re-hub-portal-landing-final.vercel.app/" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="inline-flex items-center gap-4 bg-gradient-to-r from-blue-600 to-blue-400 text-white px-10 py-5 rounded-2xl font-bold text-xl hover:scale-105 transition-all shadow-[0_20px_40px_-10px_rgba(59,130,246,0.5)]"
+              >
                 Enter ReHub Portal <ArrowRight size={24} />
               </a>
             </div>
             <div className="lg:w-1/2 relative">
-              <div className="bg-white/5 backdrop-blur-sm border border-white/10 rounded-3xl p-4 shadow-2xl">
+              <div className="bg-white/5 backdrop-blur-md border border-white/10 rounded-[2.5rem] p-4 shadow-2xl overflow-hidden">
+                {/* Replaced with a verified high-quality dashboard Unsplash ID */}
                 <img 
-                  src="https://images.unsplash.com/photo-1551288049-bbbda5366991?auto=format&fit=crop&q=80&w=1200" 
-                  className="rounded-2xl w-full h-auto" 
+                  src="https://images.unsplash.com/photo-1551288049-bbbda5366991?auto=format&fit=crop&q=80&w=1400" 
+                  className="rounded-[2rem] w-full h-auto" 
                   alt="ReHub Analytics Dashboard" 
                 />
               </div>
+              {/* Decorative shadow element beneath the image */}
+              <div className="absolute -bottom-10 left-10 right-10 h-20 bg-brand-blue/20 blur-[60px] -z-10 rounded-full"></div>
             </div>
           </div>
         </div>

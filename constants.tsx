@@ -55,7 +55,7 @@ export const BLOG_POSTS: BlogPost[] = [
     excerpt: 'Discover how our latest software update is helping property managers visualize compliance health across thousands of units in seconds.',
     category: 'Software',
     date: 'April 15, 2024',
-    imageUrl: 'https://images.unsplash.com/photo-1551288049-bbbda5366991?auto=format&fit=crop&q=80&w=1200&h=800'
+    imageUrl: 'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1200&h=800'
   }
 ];
 
